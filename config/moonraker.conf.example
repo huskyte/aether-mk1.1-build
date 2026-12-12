@@ -1,0 +1,18 @@
+# Public example. Set the local authorization rules for your own network.
+[server]
+host: 127.0.0.1
+port: 7125
+klippy_uds_address: ~/printer_data/comms/klippy.sock
+
+[update_manager]
+enable_auto_refresh: False
+enable_system_updates: False
+
+[update_manager klipper]
+channel: stable
+
+[update_manager mainsail]
+type: web
+channel: stable
+repo: mainsail-crew/mainsail
+path: /var/www/mainsail
