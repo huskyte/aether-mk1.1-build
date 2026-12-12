@@ -1,5 +1,9 @@
 # Setup and Commissioning
 
+## Board reference
+
+[**BIGTREETECH Manta M4P V2.1 connector diagram and pinout**](manta-m4p/README.md)
+
 ## Configuration files
 
 - [printer-bench.cfg](../config/printer-bench.cfg) covers the M4P bench setup with four manual steppers, three PWM outputs and two temperature inputs.
