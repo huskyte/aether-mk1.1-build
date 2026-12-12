@@ -1,17 +1,17 @@
-# Aether MK1.1 – Desktop-Prototypendrucker
+# Aether MK1.1 – Desktop Prototyping Printer
 
-Der geplante Ston3D ist bei mir nie angekommen. Die Aufgabe ist geblieben. Ich möchte einen kleinen Drucker auf dem Bürotisch haben, dem ich einen Prototyp schicken kann, ohne jeden Druck neu einzurichten. Wenn sich der Aether dafür bewährt, soll er auch mal mit ins Repair Café. Dort könnte ich schnell kleine Ersatzteile für andere Leute drucken.
+The Ston3D I had planned on never arrived, and I still need a small printer on my office desk. The goal is to send it a prototype and get back to work without having to set up the printer for every job. If the Aether works out, I'd also like to take it to the Repair Café to print small replacement parts for people on the spot.
 
-## Der Aufbau
+## The build
 
-Ich baue auf dem [Antithesis Aether MK1.1](https://github.com/antithesisengineering/Antithesis-Aether-MK1.1) auf. Beim Aether bewegt sich das Bett per CoreXY in X und Y. Der Druckkopf übernimmt Z. Mein Aufbau kombiniert die Alu-Gantry und das interne 24-V-Netzteil mit Teilen aus einem Voron V0.2 und einem Manta M4P mit CM4. Am Toolhead starte ich mit dem vorhandenen Fluxheat V6 ALPS-1.1 und einem Orbiter v2.5.
+I'm building on the [Antithesis Aether MK1.1](https://github.com/antithesisengineering/Antithesis-Aether-MK1.1). Its CoreXY mechanism moves the bed in X and Y, while the toolhead moves in Z. My build combines the aluminium gantry and internal 24 V power supply with parts from a Voron V0.2 and a Manta M4P with a CM4. I'm starting with a Fluxheat V6 ALPS-1.1 and an Orbiter v2.5.
 
-## Stand
+## Build status
 
-Die Elektronik ist auf dem Prüfstand gelaufen. Alle vier Motoren und fünf Lüfter wurden beobachtet. Der Maschinenumbau im CAD, der mechanische Aufbau und die ersten Drucke stehen noch aus. Der unkomplizierte Bürobetrieb und die Eignung fürs Repair Café sind Ziele für den fertigen Build.
+All four motors and all five fans worked on the bench. The CAD changes, mechanical assembly and first prints are still ahead. Ease of use at the office and portability for the Repair Café are goals to test on the finished machine.
 
-- [Stückliste](BOM.md)
-- [Bautagebuch](docs/BAUTAGEBUCH.md)
-- [Konfiguration und Inbetriebnahme](docs/INBETRIEBNAHME.md)
-- [CAD- und Druckdateien](cad/README.md)
-- [Lizenz](LICENSE)
+- [Bill of materials](BOM.md)
+- [Build diary](docs/BAUTAGEBUCH.md)
+- [Configuration and commissioning](docs/INBETRIEBNAHME.md)
+- [CAD and printable parts](cad/README.md)
+- [Licence](LICENSE)
