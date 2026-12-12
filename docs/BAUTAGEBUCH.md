@@ -1,15 +1,15 @@
-# Bautagebuch
+# Build Diary
 
-## 9. Dezember 2026 – Teileplanung
+## 9 December 2026 – Parts planning
 
-Der Aether soll kleine Prototypen auf dem Schreibtisch drucken und bei Bedarf mit ins Repair Café. Ich plane die Alu-Gantry und das interne 24-V-Netzteil ein. Das kompakte Bett bringt seine eigenen Sonderteile mit. Auf der Liste stehen PCB-Heizbett, Federstahlblech und die drei Aluteile. Aus dem Voron-Fundus kommen der Z-Motor und passende Lager.
+I settled on the aluminium gantry and internal 24 V supply. The small bed needs a custom PCB heater, a spring steel sheet and three aluminium parts. The Z motor and bearings can come from the Voron parts bin.
 
-## 11. Dezember 2026 – Bestellungen und Prüfstand
+## 11 December 2026 – Orders and bench test
 
-Die Misumi-Profile sind bestellt. Schienen, Riemen und Umlenkrollen kommen von KB3D. Für die Serie-5-Nut probiere ich günstige EU20-Hammermuttern. Die Passprobe bleibt offen. Bei den glatten Idlern probiere ich die 3-mm-Version, sobald ich die Riemenflucht am Aufbau vergleichen kann.
+I ordered the Misumi extrusions and sourced the rails, belt and idlers from KB3D. I’ll check how the EU20 hammer nuts clamp in the Misumi slots when the parts arrive. I’ll also try the smooth 3 mm bore idlers and see whether they line up with the belt path.
 
-Das CM4 läuft auf dem Manta M4P mit Kalico, Moonraker und Mainsail. Alle vier Motoren haben beim Einzeltest sichtbar eine Umdrehung gemacht. Beim ersten Lüftertest blieb alles still. Der SoC-Lüfter funktionierte separat, und nach Korrektur der Steckerpolung liefen alle fünf Lüfter. Für E0 ist der BTT TMC2209 V1.3 mit den auf dem Modul sichtbaren R110-Shunts eingetragen.
+The CM4 is running Kalico, Moonraker and Mainsail on the Manta M4P. I saw each of the four motors turn a full revolution in the individual tests. The fans stayed still on the first pass. The SoC fan worked on its own, and all five fans ran after I corrected the connector polarity. The E0 module is a BTT TMC2209 V1.3 with R110 shunts.
 
-## Nächster Schritt – CAD und Aufbau
+## Next – CAD and assembly
 
-Fluxheat V6 und Orbiter im CAD abgleichen, danach Einbau von Probe, Lüftern, Board und Kabeln prüfen. Wenn der Referenzaufbau mechanisch funktioniert, folgen die ersten Prototypen. Im Tagebuch halte ich fest, wie schnell der Drucker einsatzbereit ist und welche Teile ich für den Transport ändern musste.
+Check the Fluxheat and Orbiter in CAD, then work out where the probe, fans, controller and wiring go. Once the reference build moves correctly, I can print the first prototypes and see what it takes to make the printer easy to set up at the Repair Café.
