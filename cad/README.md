@@ -1,5 +1,5 @@
-# CAD und Druckteile
+# CAD and Printable Parts
 
-Die aktuellen Originaldateien stehen im [Aether-MK1.1-Projekt](https://github.com/antithesisengineering/Antithesis-Aether-MK1.1). Die für diesen Build angepassten Teile folgen nach dem CAD-Abgleich. Vorgesehen sind die STL-Exporte und, sofern verfügbar, ein STEP-Stand der angepassten Baugruppe.
+The reference files are available in the [upstream Aether MK1.1 project](https://github.com/antithesisengineering/Antithesis-Aether-MK1.1). The modified STL files will go here after the CAD fit check, along with a STEP export of the modified assembly if available.
 
-Beim Export zu jedem Teil die Upstream-Revision, den Zweck der Änderung und den Stand der Passprobe angeben.
+For each part, record the upstream revision, what changed and whether the fit has been checked on the printer.
