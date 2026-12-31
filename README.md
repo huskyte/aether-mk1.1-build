@@ -16,7 +16,7 @@ The hotspot is planned. Commissioning will verify automatic startup after a rebo
 
 ## Build status
 
-All four motors and all five fans worked on the bench. The CAD changes, mechanical assembly and first prints are still ahead. Ease of use at the office and portability for the Repair Café are goals to test on the finished machine.
+All four motors and all five fans worked on the bench. The Misumi extrusions and Orbiter v2.5 are here, and I’ve started printing parts for the build. Mechanical assembly and the first test print on the Aether are still ahead. Ease of use at the office and portability for the Repair Café are goals to test on the finished machine.
 
 - [Bill of materials](BOM.md)
 - [Build diary](docs/BAUTAGEBUCH.md)
